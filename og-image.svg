@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf8f5"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#9d3e28"/>
+  <rect x="72" y="96" width="10" height="438" fill="#9d3e28" rx="5"/>
+  <text x="116" y="180" fill="#9d3e28" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="34" font-weight="700">유흥 이용 가이드</text>
+  <text x="116" y="298" fill="#2d2a26" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="68" font-weight="800">셔츠룸·룸싸롱·텐프로·텐카페</text>
+  <text x="116" y="392" fill="#2d2a26" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="52" font-weight="600" opacity="0.88">이름과 업종의 차이 · 예약 전 확인 기준</text>
+</svg>
